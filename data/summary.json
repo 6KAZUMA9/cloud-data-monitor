@@ -1,0 +1,92 @@
+{
+  "expected_sha256": "e9effa14278a53b45249edaeae81fe9b045b374654f34d91dbc7d4005c312e1e",
+  "bytes": 65536,
+  "deadline_ms": 350.0,
+  "target_ms": 100,
+  "results": {
+    "A": {
+      "n": 30,
+      "counts": {
+        "OK": 28,
+        "TIMEOUT": 1,
+        "ERROR": 1
+      },
+      "availability": 93.33333333333333,
+      "D": 0.9333333333333333,
+      "C": 1.0,
+      "Q": 0.9285714285714286,
+      "E": 95.23809523809523,
+      "timely": 26,
+      "delivered": 28,
+      "mean": 37.1475,
+      "p95": 185.76,
+      "minimum": 21.78,
+      "maximum": 185.79,
+      "downloaded_bytes": 1835008
+    },
+    "B": {
+      "n": 30,
+      "counts": {
+        "OK": 25,
+        "ACCESS_DENIED": 2,
+        "NOT_FOUND": 2,
+        "TIMEOUT": 1
+      },
+      "availability": 83.33333333333333,
+      "D": 0.8333333333333334,
+      "C": 1.0,
+      "Q": 0.64,
+      "E": 84.46666666666667,
+      "timely": 16,
+      "delivered": 25,
+      "mean": 83.1964,
+      "p95": 190.68,
+      "minimum": 22.33,
+      "maximum": 192.96,
+      "downloaded_bytes": 1638400
+    },
+    "C": {
+      "n": 30,
+      "counts": {
+        "OK": 27,
+        "INTEGRITY_ERROR": 2,
+        "ERROR": 1
+      },
+      "availability": 90.0,
+      "D": 0.9666666666666667,
+      "C": 0.9310344827586207,
+      "Q": 0.8888888888888888,
+      "E": 94.04214559386975,
+      "timely": 24,
+      "delivered": 29,
+      "mean": 45.2262962962963,
+      "p95": 185.54,
+      "minimum": 22.15,
+      "maximum": 190.01,
+      "downloaded_bytes": 1900544
+    }
+  },
+  "overall": {
+    "n": 90,
+    "counts": {
+      "OK": 80,
+      "ACCESS_DENIED": 2,
+      "TIMEOUT": 2,
+      "NOT_FOUND": 2,
+      "INTEGRITY_ERROR": 2,
+      "ERROR": 2
+    },
+    "availability": 88.88888888888889,
+    "D": 0.9111111111111111,
+    "C": 0.975609756097561,
+    "Q": 0.825,
+    "E": 91.32384823848238,
+    "timely": 66,
+    "delivered": 82,
+    "mean": 54.264375,
+    "p95": 188.95,
+    "minimum": 21.78,
+    "maximum": 192.96,
+    "downloaded_bytes": 5373952
+  }
+}
